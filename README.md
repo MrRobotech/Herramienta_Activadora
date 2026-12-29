@@ -3,7 +3,8 @@
 
 Lanzador portátil de comandos de PowerShell para Windows, con interfaz gráfica de estilo terminal.
 
-![Pantalla principal de RoboToolkit](diseno/captura.png)
+<img width="2306" height="935" alt="image" src="https://github.com/user-attachments/assets/e7d6988a-4d7d-4b7c-bc7d-337eae3d330e" />
+
 
 ## Para qué sirve
 
